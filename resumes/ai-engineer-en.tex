@@ -11,48 +11,44 @@ M.S. in Computer Science
 B.S. in Computer Science, \textit{Magna Cum Laude}; GPA: 3.76/4.00; Viterbi Dean's List
 
 \section{Technical Skills}
-\textbf{Languages:} Python, C/C++, JavaScript/TypeScript, SQL, Java, Swift\\
-\textbf{AI/ML:} PyTorch, Triton, LLM APIs, agent workflows, RAG (BGE embeddings, ChromaDB), multimodal inference\\
-\textbf{Applications:} FastAPI, asyncio, SQLAlchemy, MySQL, PostgreSQL (Supabase), Next.js, Docker, Linux, Git
+\textbf{AI/ML:} LLM APIs, tool calling, RAG (BGE embeddings, ChromaDB), agent QA loops, PyTorch, Triton\\
+\textbf{AI Coding Tools:} Claude Code, Codex, Cursor, custom agent skills\\
+\textbf{Engineering:} Python, TypeScript, Java, C/C++, SQL; FastAPI, asyncio, Next.js, Supabase, MySQL, Docker, Git
 
 \section{Engineering \& Research Experience}
 \role{Health Intelligence Lab, UCLA}{Graduate Researcher}{}{Aug 2026 – Present}
 \begin{itemize}
-\item Working on multimodal glucose forecasting with Prof. Yuzhe Yang: harmonized CGM data from 49 datasets with meal, insulin, and wearable context, and now building patient-disjoint benchmarks to compare forecasting models.
+\item Research multimodal diabetes foundation models with Prof. Yuzhe Yang: merged CGM data from many public and clinical sources into one release, and now building patient-disjoint forecasting benchmarks.
 \end{itemize}
 \role{PMAOS / Next Big Seek}{AI Engineer Intern}{}{Jul – Aug 2026}
 \begin{itemize}
 \item Designed short-video recommendation using bidirectional user–video interest propagation, exposure budgets across multiple timescales, and fatigue controls to manage repeated recommendations.
-\item Built 11-language audio-visual affect inference that fuses evidence and abstains when modalities conflict.
-\end{itemize}
-\role{Terlingua Threads}{Full-Stack Engineer}{Remote}{Jan – May 2026}
-\begin{itemize}
-\item Built Shopify-integrated pages and Google Maps features with responsive, accessible layouts.
+\item Built an 11-language audio-visual affect pipeline that fuses evidence across modalities and abstains or reports the conflict when they disagree, instead of guessing.
 \end{itemize}
 \role{Piezolab Medical}{AI Engineer Intern}{Lake Forest, CA}{Jun – Aug 2025}
 \begin{itemize}
-\item Built an LLM-assisted pipeline to ingest, clean, and cluster 5,000+ medical-malpractice documents for quality-of-care review; developed agent workflows for vascular-care research.
+\item Built an LLM-assisted pipeline that ingests, cleans, and clusters 5,000+ medical-malpractice documents so reviewers can study quality of care across similar cases; developed agent workflows for vascular-care research.
 \end{itemize}
 
 \section{Selected AI Projects}
-\role{AI Doctor WeChat}{Python, FastAPI, MySQL, RAG}{}{2026}
+\role{AI Doctor WeChat}{Python, FastAPI, LLM APIs, ChromaDB}{}{2026}
 \begin{itemize}
-\item Built and deployed the FastAPI backend on WeChat Cloud Hosting for a clinic's Mini Program and web workspace covering clinical teaching and patient intake.
-\item Designed five-role access control so LLM-drafted visit records reach patients only after a doctor confirms them; added RAG (BGE embeddings, ChromaDB, keyword fallback) and a rate-limited asyncio queue for LLM calls.
+\item Built and deployed an LLM-powered system (WeChat Mini Program and web workspace) for a clinic's staff and patients, covering clinical teaching, clinician collaboration, and patient intake.
+\item Grounded answers with RAG (BGE embeddings, ChromaDB, keyword fallback) and a web-search tool that returns cited sources; a model registry connects DeepSeek, reasoning, and GLM vision models.
+\item Decided what the AI may do alone and when a person takes over: intakes go to a staff triage queue, and LLM-organized visit records stay drafts until a doctor confirms them; an asyncio queue keeps LLM calls fair across users.
 \end{itemize}
 \role{Fridge Manager}{Next.js, TypeScript, Supabase, LLM and vision models}{}{2026}
 \begin{itemize}
-\item Built and launched \link{https://howtoeat.food}{howtoeat.food}, an AI kitchen web app that plans meals and grocery lists from each user's inventory, leftovers, preferences, cookware, and cooking time.
-\item Added photo-based inventory recognition and LLM recipe import with user review and deduplication; built a multimodal pipeline (subtitles, ASR/OCR, keyframe vision) that turns cooking videos into recipes.
+\item Built and launched \link{https://howtoeat.food}{howtoeat.food}, an AI kitchen web app that turns each user's inventory, leftovers, and preferences into meal plans and shopping lists.
+\item Shipped multi-step AI workflows on background jobs: photo-based inventory recognition, and recipe import in which an LLM structures links, text, and videos that users correct and admins review; a video pipeline with quality gates filled the recipe library.
 \end{itemize}
-\role{Investment Analysis Agent Skill}{Python, Claude Code}{}{Jul 2026}
+\role{Investment Analysis Agent Skill}{Python, Claude Code, Codex}{}{Jul 2026}
 \begin{itemize}
-\item Built an agent skill that researches a company from its name or pitch deck and drafts an evidence-backed investment report; a Python QA harness checks each section's sources, depth, and completeness.
+\item Wrote an agent skill that researches a company from its name or pitch deck and writes an evidence-backed report; a Python QA harness blocks each section until primary sources back it.
 \end{itemize}
 
 \section{Selected ML Research}
 \begin{itemize}
-\item \textbf{Efficient Attention via Pre-Scoring} (first author; under review): selects informative keys before approximate attention; implemented in Triton and evaluated with HyperAttention on 131k-token contexts. \link{https://arxiv.org/abs/2505.11040}{arXiv:2505.11040}
-\item \textbf{MedTokenBudget} (sole author; under review): lesion-supervised token routing that keeps the diagnostic regions of dermoscopy images under a fixed token budget; evaluated on ISIC 2019.
+\item \textbf{Efficient Attention via Pre-Scoring} (first author; under review): picks informative keys before attention runs, implemented as Triton kernels and evaluated with HyperAttention. \link{https://arxiv.org/abs/2505.11040}{arXiv:2505.11040}
 \end{itemize}
 \end{document}

@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zhexiang (Bruce) Li — multimodal health models, efficient attention, and the systems around them. Selected papers, products, and roles.">
+  <meta name="description" content="Zhexiang (Bruce) Li — applied AI systems for health, agents that check their own sources, and the products around them. Selected products, roles, and research.">
   <link rel="canonical" href="https://brucelzx.github.io/">
   <link rel="alternate" hreflang="en" href="https://brucelzx.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://brucelzx.github.io/index-zh.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Zhexiang Li — Work">
-  <meta property="og:description" content="Multimodal health models, efficient attention, and the systems around them.">
+  <meta property="og:description" content="Applied AI systems for health, agents, and products.">
   <meta property="og:url" content="https://brucelzx.github.io/">
   <meta property="og:locale" content="en_US">
   <meta name="theme-color" content="#f4f1e4">
@@ -58,7 +58,7 @@
     <section class="hero wrap" aria-labelledby="hero-title">
       <p class="eyebrow" data-intro style="--d:90ms">Bruce Li · UCLA · Health Intelligence Lab</p>
       <h1 id="hero-title" data-intro style="--d:150ms">Zhexiang Li</h1>
-      <p class="hero-lede" data-intro style="--d:230ms">I build auditable models and the efficient attention systems underneath them — from mass spectra to medical images. Currently at UCLA's Health Intelligence Lab, advised by Yuzhe Yang.</p>
+      <p class="hero-lede" data-intro style="--d:230ms">I build applied AI systems, mostly for health — a clinic's LLM assistant that keeps doctors in the loop, LLM pipelines for medical documents, and agents that check their own sources. Now at UCLA's Health Intelligence Lab with Yuzhe Yang, working on multimodal glucose forecasting.</p>
       <div class="hero-links" data-intro style="--d:310ms">
         <a class="arrow-link" href="#selected">Selected work <span aria-hidden="true">↓</span></a>
         <a class="sweep" href="https://github.com/BruceLZX" target="_blank" rel="noopener">GitHub ↗</a>
@@ -78,15 +78,15 @@
             <div class="piece-main" data-intro style="--d:480ms">
               <div class="piece-rail">
                 <span class="piece-index">01</span>
-                <span class="piece-type">Paper · 2026</span>
+                <span class="piece-type">Product · 2026</span>
               </div>
               <div class="piece-copy">
-                <h3>Mass-Conservation Token Transformers</h3>
-                <p class="piece-dek">Auditable MS/MS spectrum retrieval.</p>
-                <p class="piece-body">Represent mass-conserving fragment pairs as sparse evidence tokens before ranking. Closest-mass and overlap-hard negatives, plus evidence-removal tests, ask whether the evidence actually changes the ranking.</p>
+                <h3>AI Doctor WeChat</h3>
+                <p class="piece-dek">A clinic's LLM assistant, with doctors in the loop.</p>
+                <p class="piece-body">A WeChat Mini Program for intake, a web workspace for review, and a FastAPI backend. Answers are grounded in retrieval and cited web search; intakes go to a staff triage queue, and visit records stay drafts until a doctor confirms them.</p>
                 <div class="piece-foot">
-                  <p class="piece-note">Manuscript · under review at AAAI 2027</p>
-                  <div class="piece-links"><a href="archive.html">More in the archive ↗</a></div>
+                  <p class="piece-note">WeChat · FastAPI · RAG</p>
+                  <div class="piece-links"><a href="archive.html#projects">More in the archive ↗</a></div>
                 </div>
               </div>
             </div>
@@ -96,32 +96,14 @@
             <div class="piece-main" data-intro>
               <div class="piece-rail">
                 <span class="piece-index">02</span>
-                <span class="piece-type">Paper · 2025</span>
-              </div>
-              <div class="piece-copy">
-                <h3>Efficient Attention via Pre-Scoring</h3>
-                <p class="piece-dek">Pick the key intervals before attention.</p>
-                <p class="piece-body">A pre-scoring pass that spends a fixed interaction budget only where the signal is. At 131k tokens, ChatGLM perplexity falls from 12.0 to 9.5; this is quality, not a measured speedup.</p>
-                <div class="piece-foot">
-                  <p class="piece-note">First author · under review</p>
-                  <div class="piece-links"><a href="https://arxiv.org/abs/2505.11040" target="_blank" rel="noopener">arXiv:2505.11040 ↗</a></div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="piece" data-reveal>
-            <div class="piece-main" data-intro>
-              <div class="piece-rail">
-                <span class="piece-index">03</span>
                 <span class="piece-type">Product · 2026</span>
               </div>
               <div class="piece-copy">
                 <h3>Fridge Manager</h3>
                 <p class="piece-dek">Dinner from what is already in the fridge.</p>
-                <p class="piece-body">Inventory, leftovers, dietary constraints, and time treated as one planning problem. Built with Next.js and Supabase; live at howtoeat.food.</p>
+                <p class="piece-body">Inventory, leftovers, preferences, and time treated as one planning problem. Photo inventory recognition and LLM recipe import run as background jobs, with user corrections and admin review.</p>
                 <div class="piece-foot">
-                  <p class="piece-note">Product · 2026</p>
+                  <p class="piece-note">Solo · Next.js · Supabase</p>
                   <div class="piece-links"><a class="is-live" href="https://howtoeat.food" target="_blank" rel="noopener">Live · howtoeat.food ↗</a></div>
                 </div>
               </div>
@@ -131,16 +113,34 @@
           <article class="piece" data-reveal>
             <div class="piece-main" data-intro>
               <div class="piece-rail">
-                <span class="piece-index">04</span>
-                <span class="piece-type">Product · 2026</span>
+                <span class="piece-index">03</span>
+                <span class="piece-type">Agent · 2026</span>
               </div>
               <div class="piece-copy">
-                <h3>AI Doctor WeChat</h3>
-                <p class="piece-dek">Clinical teaching, inside WeChat.</p>
-                <p class="piece-body">A Mini Program for intake, a web workspace for review, and a FastAPI retrieval backend — three surfaces serving clinicians, assistants, and students.</p>
+                <h3>Investment Analysis Agent Skill</h3>
+                <p class="piece-dek">An agent whose work is checked, not trusted.</p>
+                <p class="piece-body">Researches a company from its name or pitch deck and writes an evidence-backed investment report. A Python QA harness blocks each section until independent and primary sources back it.</p>
                 <div class="piece-foot">
-                  <p class="piece-note">WeChat · FastAPI · clinical teaching</p>
-                  <div class="piece-links"><a href="archive.html">More in the archive ↗</a></div>
+                  <p class="piece-note">Python · Claude Code · Codex</p>
+                  <div class="piece-links"><a href="archive.html#projects">More in the archive ↗</a></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="piece" data-reveal>
+            <div class="piece-main" data-intro>
+              <div class="piece-rail">
+                <span class="piece-index">04</span>
+                <span class="piece-type">Role · Jul–Aug 2026</span>
+              </div>
+              <div class="piece-copy">
+                <h3>PMAOS / Next Big Seek</h3>
+                <p class="piece-dek">Recommendation, and inference that knows when to abstain.</p>
+                <p class="piece-body">Bidirectional user–video interest propagation with exposure budgets across timescales; an <strong>11-language</strong> audio-visual pipeline that reports conflicting modalities instead of forcing a label.</p>
+                <div class="piece-foot">
+                  <p class="piece-note">Recommendation · multimodal · robotics</p>
+                  <div class="piece-links"><a href="archive.html#experience">More in the archive ↗</a></div>
                 </div>
               </div>
             </div>
@@ -150,15 +150,15 @@
             <div class="piece-main" data-intro>
               <div class="piece-rail">
                 <span class="piece-index">05</span>
-                <span class="piece-type">Role · Jul–Aug 2026</span>
+                <span class="piece-type">Role · Jun–Aug 2025</span>
               </div>
               <div class="piece-copy">
-                <h3>PMAOS / Next Big Seek</h3>
-                <p class="piece-dek">Recommendation that knows when to abstain.</p>
-                <p class="piece-body">Bidirectional interest propagation with exposure budgets; an <strong>11-language</strong> audio-visual pipeline that flags conflicting modalities instead of forcing a label.</p>
+                <h3>Piezolab Medical</h3>
+                <p class="piece-dek">LLM pipelines for medical documents.</p>
+                <p class="piece-body">Ingested, cleaned, and clustered <strong>5,000+</strong> medical-malpractice documents so reviewers could study quality of care across similar cases, and built agent workflows for vascular-care research.</p>
                 <div class="piece-foot">
-                  <p class="piece-note">Recommendation · multimodal · robotics</p>
-                  <div class="piece-links"><a href="archive.html">More in the archive ↗</a></div>
+                  <p class="piece-note">Medical AI · LLM · agents</p>
+                  <div class="piece-links"><a href="archive.html#experience">More in the archive ↗</a></div>
                 </div>
               </div>
             </div>
@@ -168,15 +168,15 @@
             <div class="piece-main" data-intro>
               <div class="piece-rail">
                 <span class="piece-index">06</span>
-                <span class="piece-type">Role · 2025–Mar 2026</span>
+                <span class="piece-type">Paper · 2025</span>
               </div>
               <div class="piece-copy">
-                <h3>CrAIg Capital</h3>
-                <p class="piece-dek">Co-founder and CTO, building the operating stack.</p>
-                <p class="piece-body">Data pipelines, workflow automation, and delivery for an AI-assisted housing debt-collection product. Technical direction, hiring, and standards.</p>
+                <h3>Efficient Attention via Pre-Scoring</h3>
+                <p class="piece-dek">Pick the key intervals before attention.</p>
+                <p class="piece-body">A pre-scoring pass that spends a fixed interaction budget only where the signal is. Implemented as Triton kernels and evaluated with HyperAttention on 131k-token contexts.</p>
                 <div class="piece-foot">
-                  <p class="piece-note">Housing · operations · AI</p>
-                  <div class="piece-links"><a href="archive.html">More in the archive ↗</a></div>
+                  <p class="piece-note">First author · under review</p>
+                  <div class="piece-links"><a href="https://arxiv.org/abs/2505.11040" target="_blank" rel="noopener">arXiv:2505.11040 ↗</a></div>
                 </div>
               </div>
             </div>
@@ -184,7 +184,7 @@
         </div>
 
         <div class="archive-strip" data-intro>
-          <p>The rest — awards, teaching, earlier roles — is in the archive.</p>
+          <p>The rest — other papers, earlier roles, teaching, and awards — is in the archive.</p>
           <nav aria-label="Full record"><a class="sweep" href="archive.html">Archive ↗</a><a class="sweep" href="cv.html">Full CV ↗</a><a class="sweep" href="archive.html#resumes">Résumés ↗</a></nav>
         </div>
       </div>

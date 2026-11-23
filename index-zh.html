@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="李哲骧（Bruce Li）——多模态健康模型、高效注意力，以及它们周围必须落地的系统。精选论文、产品与经历。">
+  <meta name="description" content="李哲骧（Bruce Li）——面向医疗健康的应用 AI 系统、会核查来源的智能体，以及相关产品。精选产品、经历与研究。">
   <link rel="canonical" href="https://brucelzx.github.io/index-zh.html">
   <link rel="alternate" hreflang="en" href="https://brucelzx.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://brucelzx.github.io/index-zh.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="李哲骧 — 作品">
-  <meta property="og:description" content="多模态健康模型、高效注意力，以及它们周围必须落地的系统。">
+  <meta property="og:description" content="面向医疗健康的应用 AI 系统、智能体与产品。">
   <meta property="og:url" content="https://brucelzx.github.io/index-zh.html">
   <meta property="og:locale" content="zh_CN">
   <meta name="theme-color" content="#f4f1e4">
@@ -58,7 +58,7 @@
     <section class="hero wrap" aria-labelledby="hero-title">
       <p class="eyebrow" data-intro style="--d:90ms">Bruce Li · UCLA · 健康智能实验室</p>
       <h1 id="hero-title" data-intro style="--d:150ms">李哲骧</h1>
-      <p class="hero-lede" data-intro style="--d:230ms">我做可审计的模型，以及它们底层的高效注意力系统——从质谱到医学图像。目前在 UCLA 的 Health Intelligence Lab，受 Yuzhe Yang 教授指导。</p>
+      <p class="hero-lede" data-intro style="--d:230ms">我做应用型 AI 系统，主要面向医疗健康：让医生始终把关的诊所大模型助手、处理医疗文档的大模型流程，以及会核查自身来源的智能体。目前在 UCLA Health Intelligence Lab 跟随 Yuzhe Yang 教授，研究多模态血糖预测。</p>
       <div class="hero-links" data-intro style="--d:310ms">
         <a class="arrow-link" href="#selected">精选作品 <span aria-hidden="true">↓</span></a>
         <a class="sweep" href="https://github.com/BruceLZX" target="_blank" rel="noopener">GitHub ↗</a>
@@ -78,15 +78,15 @@
             <div class="piece-main" data-intro style="--d:480ms">
               <div class="piece-rail">
                 <span class="piece-index">01</span>
-                <span class="piece-type">论文 · 2026</span>
+                <span class="piece-type">产品 · 2026</span>
               </div>
               <div class="piece-copy">
-                <h3>Mass-Conservation Token Transformers</h3>
-                <p class="piece-dek">可审计的 MS/MS 谱图检索。</p>
-                <p class="piece-body">把满足质量守恒的碎片对表示为稀疏证据 token，再做谱图排序。用 closest-mass 与 overlap-hard 难负样本，以及移除证据后的排序变化，检查证据是否真的参与判断。</p>
+                <h3>AI Doctor WeChat</h3>
+                <p class="piece-dek">诊所里的大模型助手，医生始终把关。</p>
+                <p class="piece-body">小程序做采集，Web 做细看，FastAPI 做后端。回答以检索和带引用的网页搜索为依据；患者资料先进员工分诊队列，病历经医生确认前一直是草稿。</p>
                 <div class="piece-foot">
-                  <p class="piece-note">稿件 · AAAI 2027 审稿中</p>
-                  <div class="piece-links"><a href="archive-zh.html">更多见档案 ↗</a></div>
+                  <p class="piece-note">微信 · FastAPI · RAG</p>
+                  <div class="piece-links"><a href="archive-zh.html#projects">更多见档案 ↗</a></div>
                 </div>
               </div>
             </div>
@@ -96,32 +96,14 @@
             <div class="piece-main" data-intro>
               <div class="piece-rail">
                 <span class="piece-index">02</span>
-                <span class="piece-type">论文 · 2025</span>
-              </div>
-              <div class="piece-copy">
-                <h3>Efficient Attention via Pre-Scoring</h3>
-                <p class="piece-dek">在注意力之前，先挑出关键区间。</p>
-                <p class="piece-body">先给键区间打分，再把固定交互预算只花在有信号的地方。131k 上下文下，ChatGLM 困惑度从 12.0 降到 9.5；这是质量结果，不是实测加速比。</p>
-                <div class="piece-foot">
-                  <p class="piece-note">第一作者 · 审稿中</p>
-                  <div class="piece-links"><a href="https://arxiv.org/abs/2505.11040" target="_blank" rel="noopener">arXiv:2505.11040 ↗</a></div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="piece" data-reveal>
-            <div class="piece-main" data-intro>
-              <div class="piece-rail">
-                <span class="piece-index">03</span>
                 <span class="piece-type">产品 · 2026</span>
               </div>
               <div class="piece-copy">
                 <h3>Fridge Manager</h3>
                 <p class="piece-dek">用冰箱里已有的东西做一顿饭。</p>
-                <p class="piece-body">把库存、剩菜、饮食约束和时间放在同一个规划问题里。Next.js + Supabase，已上线 howtoeat.food。</p>
+                <p class="piece-body">把库存、剩菜、偏好和时间放在同一个规划问题里。拍照识别库存、大模型菜谱导入都在后台任务中运行，由用户修正、管理员审核。</p>
                 <div class="piece-foot">
-                  <p class="piece-note">产品 · 2026</p>
+                  <p class="piece-note">独立开发 · Next.js · Supabase</p>
                   <div class="piece-links"><a class="is-live" href="https://howtoeat.food" target="_blank" rel="noopener">已上线 · howtoeat.food ↗</a></div>
                 </div>
               </div>
@@ -131,16 +113,34 @@
           <article class="piece" data-reveal>
             <div class="piece-main" data-intro>
               <div class="piece-rail">
-                <span class="piece-index">04</span>
-                <span class="piece-type">产品 · 2026</span>
+                <span class="piece-index">03</span>
+                <span class="piece-type">智能体 · 2026</span>
               </div>
               <div class="piece-copy">
-                <h3>AI Doctor WeChat</h3>
-                <p class="piece-dek">把临床教学放回微信。</p>
-                <p class="piece-body">小程序做采集，Web 做细看，FastAPI 做教学资料检索——三个界面服务医生、助理和学生。</p>
+                <h3>投资分析 Agent Skill</h3>
+                <p class="piece-dek">让智能体的结果经过核查，而不是直接采信。</p>
+                <p class="piece-body">根据公司名称或商业计划书调研，写出有证据支撑的投资报告。Python 质检框架在每一节有独立与一手来源支撑之前不予放行。</p>
                 <div class="piece-foot">
-                  <p class="piece-note">微信 · FastAPI · 临床教学</p>
-                  <div class="piece-links"><a href="archive-zh.html">更多见档案 ↗</a></div>
+                  <p class="piece-note">Python · Claude Code · Codex</p>
+                  <div class="piece-links"><a href="archive-zh.html#projects">更多见档案 ↗</a></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="piece" data-reveal>
+            <div class="piece-main" data-intro>
+              <div class="piece-rail">
+                <span class="piece-index">04</span>
+                <span class="piece-type">经历 · 2026.07–08</span>
+              </div>
+              <div class="piece-copy">
+                <h3>PMAOS / Next Big Seek</h3>
+                <p class="piece-dek">推荐算法，以及知道何时该弃权的多模态推理。</p>
+                <p class="piece-body">用户与视频双向兴趣传播，配合多时间尺度的曝光预算；<strong>11 种语言</strong>的音视频链路，遇到模态冲突会标出来，而不是强行给标签。</p>
+                <div class="piece-foot">
+                  <p class="piece-note">推荐 · 多模态 · 机器人</p>
+                  <div class="piece-links"><a href="archive-zh.html#experience">更多见档案 ↗</a></div>
                 </div>
               </div>
             </div>
@@ -150,15 +150,15 @@
             <div class="piece-main" data-intro>
               <div class="piece-rail">
                 <span class="piece-index">05</span>
-                <span class="piece-type">经历 · 2026.07–08</span>
+                <span class="piece-type">经历 · 2025.06–08</span>
               </div>
               <div class="piece-copy">
-                <h3>PMAOS / Next Big Seek</h3>
-                <p class="piece-dek">知道什么时候该弃权的推荐。</p>
-                <p class="piece-body">双向兴趣传播与曝光预算；<strong>11 种语言</strong>的音视频链路，遇到模态冲突会标出来，而不是强行给标签。</p>
+                <h3>Piezolab Medical</h3>
+                <p class="piece-dek">面向医疗文档的大模型流程。</p>
+                <p class="piece-body">对 <strong>5,000 余份</strong>医疗事故资料进行导入、清洗与聚类，便于对比相似病例、研究医疗质量；为血管护理研究搭建智能体工作流程。</p>
                 <div class="piece-foot">
-                  <p class="piece-note">推荐 · 多模态 · 机器人</p>
-                  <div class="piece-links"><a href="archive-zh.html">更多见档案 ↗</a></div>
+                  <p class="piece-note">医疗 AI · 大模型 · 智能体</p>
+                  <div class="piece-links"><a href="archive-zh.html#experience">更多见档案 ↗</a></div>
                 </div>
               </div>
             </div>
@@ -168,15 +168,15 @@
             <div class="piece-main" data-intro>
               <div class="piece-rail">
                 <span class="piece-index">06</span>
-                <span class="piece-type">经历 · 2025–2026.03</span>
+                <span class="piece-type">论文 · 2025</span>
               </div>
               <div class="piece-copy">
-                <h3>CrAIg Capital</h3>
-                <p class="piece-dek">联合创始人 / CTO，搭起运营栈。</p>
-                <p class="piece-body">为 AI 辅助住房债务催收产品搭数据管线、流程自动化与交付；负责技术方向、招聘和标准。</p>
+                <h3>Efficient Attention via Pre-Scoring</h3>
+                <p class="piece-dek">在注意力之前，先挑出关键区间。</p>
+                <p class="piece-body">先给键区间打分，再把固定交互预算只花在有信号的地方。用 Triton 内核实现，并与 HyperAttention 结合，在 131k token 上下文上评估。</p>
                 <div class="piece-foot">
-                  <p class="piece-note">住房 · 运营 · AI</p>
-                  <div class="piece-links"><a href="archive-zh.html">更多见档案 ↗</a></div>
+                  <p class="piece-note">第一作者 · 审稿中</p>
+                  <div class="piece-links"><a href="https://arxiv.org/abs/2505.11040" target="_blank" rel="noopener">arXiv:2505.11040 ↗</a></div>
                 </div>
               </div>
             </div>
@@ -184,7 +184,7 @@
         </div>
 
         <div class="archive-strip" data-intro>
-          <p>其余内容——奖项、教学、更早的经历——都在档案里。</p>
+          <p>其余内容——其他论文、更早的经历、教学与奖项——都在档案里。</p>
           <nav aria-label="完整记录"><a class="sweep" href="archive-zh.html">档案 ↗</a><a class="sweep" href="cv_zh.html">完整履历 ↗</a><a class="sweep" href="archive-zh.html#resumes">简历 ↗</a></nav>
         </div>
       </div>

@@ -19,7 +19,7 @@ B.S. in Computer Science, \textit{Magna Cum Laude}; GPA: 3.76/4.00; Viterbi Dean
 \detail{Advisor: Prof. Yuzhe Yang}
 \begin{itemize}
 \item Working on multimodal foundation models for diabetes that forecast glucose from continuous glucose monitoring (CGM) together with insulin, meals, activity, and patient context.
-\item Harmonized CGM data from 49 datasets into a common format with meal, insulin, and wearable context; now building patient-disjoint benchmarks to compare GluFormer, T1DFormer, and custom forecasting models.
+\item Merged CGM data from many public and clinical sources into one release and screened it for recordings duplicated across sources; now building patient-disjoint benchmarks to compare GluFormer, T1DFormer, and custom forecasting models.
 \end{itemize}
 \role{Prof. Yan Liu's Group, USC}{Drug Discovery Research}{}{Spring 2026}
 \detail{Research collaboration with a Ph.D. student in the group}
@@ -29,6 +29,12 @@ B.S. in Computer Science, \textit{Magna Cum Laude}; GPA: 3.76/4.00; Viterbi Dean
 \end{itemize}
 
 \section{Selected Papers \& Research Contributions}
+\entry{Efficient Attention via Pre-Scoring}{2025}
+\detail{\textbf{Zhexiang Li}, Haoyu Wang, Yutong Bao, David Woodruff. Under review. \link{https://arxiv.org/abs/2505.11040}{arXiv:2505.11040}}
+\begin{itemize}
+\item Proposed pre-scoring to prioritize informative keys before approximate attention; implemented key selection in Triton as first author, advised by Prof. David P. Woodruff (CMU).
+\item Integrated pre-scoring with HyperAttention and evaluated it on ChatGLM with 131k-token contexts.
+\end{itemize}
 \entry{MedTokenBudget: Lesion-Preserving Token Routing}{2026}
 \detail{\textbf{Zhexiang Li} (sole author). Under review.}
 \begin{itemize}
@@ -37,19 +43,13 @@ B.S. in Computer Science, \textit{Magna Cum Laude}; GPA: 3.76/4.00; Viterbi Dean
 \entry{Mass-Conservation Token Transformers for MS/MS Retrieval}{2026}
 \detail{Under review at AAAI 2027}
 \begin{itemize}
-\item Encoded mass-conserving fragment pairs as sparse evidence tokens for spectrum retrieval; built mass- and overlap-based hard negatives and tested how rankings change when the evidence is removed.
-\end{itemize}
-\entry{Efficient Attention via Pre-Scoring}{2025}
-\detail{\textbf{Zhexiang Li}, Haoyu Wang, Yutong Bao, David Woodruff. Under review. \link{https://arxiv.org/abs/2505.11040}{arXiv:2505.11040}}
-\begin{itemize}
-\item Proposed pre-scoring to prioritize informative keys before approximate attention; implemented key selection in Triton as first author, advised by Prof. David P. Woodruff (CMU).
-\item Integrated pre-scoring with HyperAttention and evaluated it on ChatGLM with 131k-token contexts.
+\item Encoded mass-conserving fragment pairs as sparse evidence tokens to rerank candidate molecules for MS/MS spectra; tested the ranking with mass- and overlap-based hard negatives and evidence-removal checks.
 \end{itemize}
 
 \section{Additional Experience}
 \role{Piezolab Medical}{AI Engineer Intern}{Lake Forest, CA}{Jun – Aug 2025}
 \begin{itemize}
-\item Built an LLM-assisted pipeline to ingest, clean, and cluster 5,000+ medical-malpractice documents for quality-of-care research; developed agent workflows for vascular-care research.
+\item Built an LLM-assisted pipeline to ingest, clean, and cluster 5,000+ medical-malpractice documents so reviewers can study quality of care across similar cases; developed agent workflows for vascular-care research.
 \end{itemize}
 \role{University of California, Santa Cruz}{Machine Learning Tutor}{}{Spring 2023}
 \begin{itemize}

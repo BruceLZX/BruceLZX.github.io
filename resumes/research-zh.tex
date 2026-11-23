@@ -24,7 +24,7 @@
 \detail{导师：Yuzhe Yang 教授}
 \begin{itemize}
 \item 正在研究糖尿病多模态基础模型，结合连续血糖监测（CGM）与胰岛素、饮食、活动等信息预测血糖。
-\item 已将 49 个数据集的 CGM 数据整理为统一格式，纳入饮食、胰岛素与可穿戴设备信息；正在搭建按患者划分的基准，用于比较 GluFormer、T1DFormer 及自研预测模型。
+\item 已将多个公开与临床来源的 CGM 数据合并为统一版本，并排查跨来源重复的记录；正在搭建按患者划分的基准，用于比较 GluFormer、T1DFormer 及自研预测模型。
 \end{itemize}
 \role{USC Yan Liu 教授课题组}{药物发现研究}{}{2026 年春}
 \detail{与课题组博士生合作开展研究}
@@ -34,6 +34,12 @@
 \end{itemize}
 
 \section{代表论文与研究贡献}
+\entry{Efficient Attention via Pre-Scoring：注意力预评分}{2025}
+\detail{\textbf{Zhexiang Li}、Haoyu Wang、Yutong Bao、David Woodruff；审稿中。\link{https://arxiv.org/abs/2505.11040}{arXiv:2505.11040}}
+\begin{itemize}
+\item 作为第一作者，在 CMU David P. Woodruff 教授指导下提出预评分方法，在近似注意力计算前筛选关键 key，并用 Triton 实现。
+\item 将预评分与 HyperAttention 结合，在固定交互预算下用 ChatGLM 的 131k token 长上下文进行评估。
+\end{itemize}
 \entry{MedTokenBudget：保留病灶信息的视觉 token 路由}{2026}
 \detail{\textbf{Zhexiang Li}（独立作者）；审稿中。}
 \begin{itemize}
@@ -42,19 +48,13 @@
 \entry{基于质量守恒证据的 MS/MS 谱图检索}{2026}
 \detail{AAAI 2027 审稿中}
 \begin{itemize}
-\item 将满足质量守恒关系的碎片对编码为稀疏证据 token；构建质量接近和谱峰重叠的难负样本，并检验移除证据后检索排序的变化。
-\end{itemize}
-\entry{Efficient Attention via Pre-Scoring：注意力预评分}{2025}
-\detail{\textbf{Zhexiang Li}、Haoyu Wang、Yutong Bao、David Woodruff；审稿中。\link{https://arxiv.org/abs/2505.11040}{arXiv:2505.11040}}
-\begin{itemize}
-\item 作为第一作者，在 CMU David P. Woodruff 教授指导下提出预评分方法，在近似注意力计算前筛选关键 key，并用 Triton 实现。
-\item 将预评分与 HyperAttention 结合，在固定交互预算下用 ChatGLM 的 131k token 长上下文进行评估。
+\item 将满足质量守恒关系的碎片对编码为稀疏证据 token，对候选分子重新排序；用质量接近和谱峰重叠的难负样本及证据移除检验评估排序。
 \end{itemize}
 
 \section{其他经历}
 \role{Piezolab Medical}{AI 工程实习生}{加州 Lake Forest}{2025.06 – 2025.08}
 \begin{itemize}
-\item 搭建大模型辅助流程，对 5,000 余份医疗事故资料进行导入、清洗与聚类，支持医疗质量研究；为血管护理研究开发智能体工作流程。
+\item 搭建大模型辅助流程，对 5,000 余份医疗事故资料进行导入、清洗与聚类，便于对比相似病例、研究医疗质量；为血管护理研究开发智能体工作流程。
 \end{itemize}
 \role{UCSC 机器学习导论}{课程辅导员}{}{2023 年春}
 \begin{itemize}

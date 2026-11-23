@@ -24,24 +24,24 @@
 
     <section id="research" aria-labelledby="research-title">
       <h2 id="research-title">科研经历</h2>
-      <article class="entry"><div class="entry-head"><h3>研究生研究员 | UCLA Health Intelligence Lab（HAIL）</h3><time>2026.08 – 至今</time></div><p class="subline">导师：Yuzhe Yang 教授</p><ul><li>正在研究糖尿病多模态基础模型，将连续血糖监测（CGM）与胰岛素、饮食、活动及患者背景信息结合，用于血糖预测。</li><li>已将 49 个数据集的 CGM 数据整理为统一格式，纳入饮食、胰岛素与可穿戴设备信息。</li><li>正在搭建按患者划分的 MetaboNet 基准，用于比较 GluFormer、T1DFormer、自研预测状态模型及 Transformer 在未来 30、60、120 分钟的预测表现。</li></ul></article>
+      <article class="entry"><div class="entry-head"><h3>研究生研究员 | UCLA Health Intelligence Lab（HAIL）</h3><time>2026.08 – 至今</time></div><p class="subline">导师：Yuzhe Yang 教授</p><ul><li>正在研究糖尿病多模态基础模型，将连续血糖监测（CGM）与胰岛素、饮食、活动及患者背景信息结合，用于血糖预测。</li><li>已将多个公开与临床来源的 CGM 数据合并为统一版本并核对来源，同时排查跨来源重复的记录。</li><li>正在搭建按患者划分的 MetaboNet 基准，用于比较 GluFormer、T1DFormer、自研预测状态模型及 Transformer 在未来 30、60、120 分钟的预测表现。</li></ul></article>
       <article class="entry"><div class="entry-head"><h3>USC 药物发现研究</h3><time>2026 年春</time></div><p class="subline">跟随 Yan Liu 教授课题组博士生开展研究 · <a href="assets/pdf/ZhexiangLi_DrugDis_Poster.pptx.pdf">项目海报</a></p><ul><li>围绕 SARS-CoV-2 抗病毒药物发现，在七个 TDC 数据集上比较分子描述符模型、Chemprop 与混合模型，采用分子骨架划分评估泛化能力。</li><li>结合分子描述符重要性和 SHAP 分析，考察模型预测背后的分子特征。</li></ul></article>
     </section>
 
     <section id="publications" aria-labelledby="publications-title">
       <h2 id="publications-title">论文与在投稿件</h2>
       <article class="entry"><div class="entry-head"><h3>MedTokenBudget: Lesion-Preserving Token Routing for Dermoscopic Image Classification</h3><time>2026</time></div><p class="subline"><strong>Zhexiang Li</strong>（独立作者）；审稿中</p><p>在冻结的视觉骨干网络后设计病灶监督的 token 路由，使皮肤镜图像分类在固定 token 预算下保留诊断区域；结合预算课程学习、多样性正则与注意力蒸馏训练，并在 ISIC 2019 上评估。</p></article>
-      <article class="entry"><div class="entry-head"><h3>Mass-Conservation Token Transformers for Auditable MS/MS Spectrum Retrieval</h3><time>2026</time></div><p class="subline">AAAI 2027 审稿中</p><p>将满足质量守恒关系的碎片对表示为稀疏 token，用于质谱检索。构建质量接近、谱峰重叠等难负样本，并移除证据 token 比较排序变化，检验证据是否真正参与了模型判断。</p></article>
+      <article class="entry"><div class="entry-head"><h3>Mass-Conservation Token Transformers for Auditable MS/MS Spectrum Retrieval</h3><time>2026</time></div><p class="subline">AAAI 2027 审稿中</p><p>将满足质量守恒关系的碎片对表示为稀疏证据 token，对质谱的候选分子重新排序。构建质量接近、谱峰重叠等难负样本，并移除证据 token 比较排序变化，检验证据是否真正参与了模型判断。</p></article>
       <article class="entry"><div class="entry-head"><h3>Efficient Attention via Pre-Scoring: Prioritizing Informative Keys in Transformers</h3><time>2025</time></div><p class="subline"><strong>Zhexiang Li</strong>、Haoyu Wang、Yutong Bao、David Woodruff；审稿中 · <a href="https://arxiv.org/abs/2505.11040">arXiv:2505.11040</a></p><p>第一作者，受 CMU David P. Woodruff 教授指导，提出预评分方法并用 Triton 实现关键 key 筛选；与 HyperAttention 结合，用 ChatGLM 的 131k token 长上下文进行评估。</p></article>
       <article class="entry"><div class="entry-head"><h3>Game Theory in Companies</h3><time>2023</time></div><p class="subline">S. Li, <strong>Z. Li</strong>, Z. Liu. <em>Advances in Economics, Management and Political Sciences</em>, 16(1), 357–366. <a href="https://doi.org/10.54254/2754-1169/16/20231043">DOI</a></p><p>受 UC Berkeley Ming Gu 教授指导，带领团队将游戏发行决策建模为两人标准式博弈，使用 Python 和 Gambit 枚举纳什均衡。</p></article>
     </section>
 
     <section id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">工作与创业经历</h2>
-      <article class="entry"><div class="entry-head"><h3>AI 工程实习生 | 未来求索 / PMAOS</h3><time>2026.07 – 2026.08</time></div><ul><li>设计短视频推荐算法，将用户与视频双向兴趣传播、多时间尺度曝光预算和疲劳控制结合，用于管理重复推荐与不同兴趣的曝光分配。</li><li>开发支持 11 种语言的音视频情绪识别，将不同模态的证据融合到定点决策层；当证据不足或冲突时，允许暂不判断或明确报告冲突；以 C 语言实现于 Cortex-M3 与 ARM926EJ-S 平台。</li><li>筛选 10 mm 以下的压电机器人方案，为 9 mm 候选设计 PZT-钢悬臂实验和验收条件；项目推进至实验与采购准备阶段。</li></ul></article>
+      <article class="entry"><div class="entry-head"><h3>AI 工程实习生 | 未来求索 / PMAOS</h3><time>2026.07 – 2026.08</time></div><ul><li>设计短视频推荐算法，将用户与视频双向兴趣传播、多时间尺度曝光预算和疲劳控制结合，用于管理重复推荐与不同兴趣的曝光分配。</li><li>开发支持 11 种语言的音视频情绪识别流程，融合各模态证据；模态之间不一致时暂不判断或报告冲突，而不是强行给出结论；定点决策层以 C 语言实现于 Cortex-M3 与 ARM926EJ-S 平台。</li><li>筛选 10 mm 以下的压电机器人方案，为 9 mm 候选设计 PZT-钢悬臂实验和验收条件；项目推进至实验与采购准备阶段。</li></ul></article>
       <article class="entry"><div class="entry-head"><h3>全栈工程师 | Terlingua Threads（远程）</h3><time>2026.01 – 2026.05</time></div><p>开发 Shopify 集成页面及 Google Maps 功能，优化响应式布局、无障碍访问、搜索引擎收录与内容维护。</p></article>
-      <article class="entry"><div class="entry-head"><h3>联合创始人兼 CTO | CrAIg Capital（洛杉矶）</h3><time>2025 – 2026.03</time></div><ul><li>围绕 AI 辅助房屋债务催收负责产品与工程建设，搭建数据处理与流程自动化能力。</li><li>参与创业初期的技术选型、招聘规划和交付标准制定。</li></ul></article>
-      <article class="entry"><div class="entry-head"><h3>AI 工程实习生 | Piezolab Medical（加州 Lake Forest）</h3><time>2025.06 – 2025.08</time></div><ul><li>搭建大模型辅助文档处理流程，对 5,000 余份医疗事故资料进行导入、清洗与聚类，支持医疗质量分析。</li><li>为血管护理研究开发智能体工作流程，编写实验检查清单。</li></ul></article>
+      <article class="entry"><div class="entry-head"><h3>联合创始人兼 CTO | CrAIg Capital（洛杉矶）</h3><time>2025.08 – 2026.05</time></div><ul><li>围绕 AI 辅助房屋债务催收负责产品与工程建设，搭建数据处理与流程自动化能力。</li><li>参与创业初期的技术选型、招聘规划和交付标准制定。</li></ul></article>
+      <article class="entry"><div class="entry-head"><h3>AI 工程实习生 | Piezolab Medical（加州 Lake Forest）</h3><time>2025.06 – 2025.08</time></div><ul><li>搭建大模型辅助文档处理流程，对 5,000 余份医疗事故资料进行导入、清洗与聚类，便于对比相似病例、研究医疗质量。</li><li>为血管护理研究开发智能体工作流程，编写实验检查清单。</li></ul></article>
       <article class="entry"><div class="entry-head"><h3>商务拓展实习生 | 杭州好安健客科技有限公司（杭州）</h3><time>2024.06 – 2024.08</time></div><p>轮转主要部门，梳理基于网易 CodeWave 的内部平台需求，参与工程师招聘、程序结构与界面规划。</p></article>
       <article class="entry"><div class="entry-head"><h3>应用工程师实习生 | Synaptics（加州圣何塞）</h3><time>2023.06 – 2023.08</time></div><p>验证产品固件；使用 ESP32 和阿里云搭建传感器数据链路，将 I²C 数据转换为 MQTT 消息，供内部看板使用。</p></article>
       <article class="entry"><div class="entry-head"><h3>投资分析实习生 | GUDU Medical（远程）</h3><time>2021.01 – 至今</time></div><p>参与医疗科技项目筛选、市场研究与尽职调查，协助财务建模和估值分析。</p></article>
@@ -49,9 +49,9 @@
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">代表项目</h2>
-      <article class="entry"><div class="entry-head"><h3>Fridge Manager</h3><time>2026</time></div><p class="subline">Next.js · TypeScript · Supabase · 大模型与视觉模型 · <a href="https://howtoeat.food">howtoeat.food</a></p><ul><li>开发并上线 AI 厨房助手，根据每位用户的库存、剩菜、偏好、厨具与烹饪时间生成每日、每周菜单和采购清单。</li><li>实现拍照识别库存与大模型菜谱导入（用户修正、管理员 AI 审核、去重）；以 Supabase Postgres 行级安全策略隔离每位用户的数据。</li><li>搭建离线多模态视频流程（字幕、ASR/OCR、关键帧视觉），把烹饪视频整理成结构化菜谱，充实菜谱库。</li></ul></article>
-      <article class="entry"><div class="entry-head"><h3>AI Doctor WeChat</h3><time>2026</time></div><p class="subline">Python · FastAPI · MySQL · RAG · 微信小程序</p><ul><li>开发并在微信云托管部署 FastAPI 后端，支撑诊所小程序与 Web 工作台的临床教学、医生协作和患者信息采集。</li><li>设计五类角色权限：大模型整理的就诊记录在医生确认前仅为草稿，确认后才对患者可见；以 asyncio 队列按全局、用户和接口限额调度大模型调用。</li><li>实现检索增强生成（RAG）：BGE 向量、ChromaDB 余弦检索与关键词兜底。</li></ul></article>
-      <article class="entry"><div class="entry-head"><h3>投资分析 Agent Skill</h3><time>2026.07</time></div><p class="subline">Python · Claude Code</p><p>编写智能体技能，根据公司名称或商业计划书调研并起草有证据支撑的投资报告；用 Python 质检框架检查每一节的来源、深度和完整性。</p></article>
+      <article class="entry"><div class="entry-head"><h3>Fridge Manager</h3><time>2026</time></div><p class="subline">独立开发 · Next.js · TypeScript · Supabase · 大模型与视觉模型 · <a href="https://howtoeat.food">howtoeat.food</a></p><ul><li>开发并上线 AI 厨房助手，根据每位用户的库存、剩菜、偏好、厨具与烹饪时间生成每日、每周菜单和采购清单。</li><li>在后台任务中实现多步骤 AI 流程：拍照识别库存；由大模型把链接、文字和视频整理成结构化菜谱，再由用户修正、管理员审核；以 Supabase Postgres 行级安全策略隔离每位用户的数据。</li><li>搭建离线视频流程（字幕、ASR/OCR、关键帧视觉），每道菜谱都经过质量关卡后进入菜谱库。</li></ul></article>
+      <article class="entry"><div class="entry-head"><h3>AI Doctor WeChat</h3><time>2026</time></div><p class="subline">Python · FastAPI · 大模型 API · ChromaDB · 微信小程序</p><ul><li>开发并部署面向诊所员工和患者的大模型系统（微信小程序、Web 工作台，以及部署在微信云托管上的 FastAPI 后端），覆盖临床教学、医生协作与患者信息采集。</li><li>用 RAG（BGE 向量、ChromaDB、关键词兜底）和返回引用来源的网页搜索工具支撑聊天与教学回答；模型注册表接入 DeepSeek、推理模型与 GLM 视觉模型。</li><li>明确 AI 能独立做什么、何时交给人：患者资料先进入员工分诊队列；在五类角色权限下，大模型整理的就诊记录经医生确认后才对患者可见；asyncio 队列让各用户公平地使用大模型。</li></ul></article>
+      <article class="entry"><div class="entry-head"><h3>投资分析 Agent Skill</h3><time>2026.07</time></div><p class="subline">Python · Claude Code · Codex</p><p>编写智能体技能，根据公司名称或商业计划书调研并写出有证据支撑的投资报告。Python 质检框架在每一节有独立与一手来源、足够深度和覆盖之前不予放行，让智能体的输出经过核查而不是直接采信。</p></article>
       <article class="entry"><div class="entry-head"><h3>AI 名片助手</h3><time>2026.01 – 至今</time></div><p class="subline">Swift · SwiftUI · 视觉解析 · OCR · <a href="https://github.com/BruceLZX/Business-Card-AI-organzier">源代码</a></p><p>将名片照片整理为可检索的联系人和公司档案；支持视觉解析、OCR 备用识别、多图核对与中英文信息复核。</p></article>
     </section>
 
@@ -70,7 +70,7 @@
 
     <section id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">技术能力</h2>
-      <div class="skills"><p><b>编程语言：</b>Python、C/C++、JavaScript/TypeScript、SQL、Java、Swift</p><p><b>机器学习：</b>PyTorch、Triton、scikit-learn、RDKit、Chemprop；多模态建模、高效注意力、推荐算法与分子性质预测</p><p><b>大模型应用：</b>大模型与视觉模型 API、智能体工作流、检索增强生成（BGE 向量、ChromaDB）、ASR/OCR 流程</p><p><b>工程实践：</b>FastAPI、asyncio、SQLAlchemy、MySQL、PostgreSQL（Supabase）、Next.js、Docker、Linux、Git；自动化测试与数据处理流程</p></div>
+      <div class="skills"><p><b>编程语言：</b>Python、C/C++、JavaScript/TypeScript、SQL、Java、Swift</p><p><b>机器学习：</b>PyTorch、Triton、scikit-learn、RDKit、Chemprop；多模态建模、高效注意力、推荐算法与分子性质预测</p><p><b>大模型应用：</b>大模型与视觉模型 API、工具调用、带引用的网页搜索、检索增强生成（BGE 向量、ChromaDB）、智能体质检循环、ASR/OCR 流程</p><p><b>AI 编程工具：</b>Claude Code、Codex、Cursor、自定义 Agent Skill</p><p><b>工程实践：</b>FastAPI、asyncio、SQLAlchemy、MySQL、PostgreSQL（Supabase）、Next.js、Docker、Linux、Git</p></div>
     </section>
     <footer>更新于 2026 年 11 月 · <a href="archive-zh.html">完整经历档案与求职简历</a></footer>
   </main>

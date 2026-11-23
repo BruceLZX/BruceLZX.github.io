@@ -26,8 +26,9 @@ identifiers are only used for source and intermediate files.
 - Lead with what is being done and what was done, not with results. Describe
   unfinished work, such as the HAIL project, as ongoing. Leave out outcome
   metrics (accuracy, AUROC, perplexity) and volume counts (endpoints, tables,
-  checks, yields); keep only numbers that describe scope, such as 5,000+
-  documents, 11 languages, or 49 datasets.
+  checks, yields, datasets, records); keep only numbers that state the task,
+  such as 5,000+ documents or 11 languages. Say what a system does, for whom,
+  and which key design choice it makes.
 - Keep skills near the top of both resumes, ordered for the intended role.
 - Write English and Chinese separately. Keep dates, affiliations, links, publication
   status, and factual claims aligned; sentence structure need not match.
@@ -104,24 +105,33 @@ with their sources.
 - PMAOS delivery/deployment status, business impact, and additional clinical
   workflow outcomes must not be inferred from code or test counts.
 - Magna Cum Laude and GPA 3.76: USC transcript, "USC Degrees Awarded".
-- HAIL: ongoing. CGM data from 49 datasets has been harmonized; benchmarks are
-  being built and no model has results yet. Write it as work in progress,
-  without record counts or release checks.
+- HAIL: ongoing. CGM data from many public and clinical sources has been
+  merged into one release and screened for recordings duplicated across
+  sources; benchmarks are being built and no model has results yet. Write it
+  as work in progress, without dataset, record, or check counts.
 - Drug discovery: a collaboration with a Ph.D. student; describe the
   benchmarking and SHAP analysis. The poster holds the model comparison.
 - AI Doctor: a FastAPI backend on WeChat Cloud Hosting, five-role access with
   doctor confirmation, RAG with BGE embeddings, ChromaDB, and keyword fallback,
-  and an asyncio queue with global, per-user, and per-API limits. Write
+  an asyncio queue with global, per-user, and per-API limits, a web-search tool
+  that returns cited sources, a model registry (DeepSeek, reasoning, GLM
+  vision), and a staff triage queue for patient intakes. Write
   "implemented RAG" and "deployed backend"; the cloud image skips the vector
   dependencies, so do not claim vector RAG in production.
-- Fridge Manager is the live howtoeat.food app; its offline pipeline turns
-  cooking videos into structured recipes. The investment-analysis agent skill
+- Fridge Manager is the live howtoeat.food app, built solo; inventory
+  recognition and recipe import run as background jobs, and its offline
+  pipeline turns cooking videos into structured recipes. The investment-analysis agent skill
   drafts evidence-backed reports and checks each section with a Python QA harness.
-- Selection (November 2026): the AI Engineer resume keeps HAIL, PMAOS,
-  Piezolab, and Terlingua as a one-line entry, then AI Doctor, Fridge Manager,
-  and the agent skill. Synaptics (oldest, least AI-related) and the
-  business-card app (its vision parsing overlaps Fridge Manager) stay in the
-  full CV/archive.
+- CrAIg Capital: Aug 2025 – May 2026 (candidate profile); a three-person team
+  in which the owner led technology; piloted during undergrad, not continued.
+- Selection (late November 2026, following the application workspace's AI-role
+  resumes): the AI Engineer resume keeps HAIL, PMAOS, and Piezolab, then AI
+  Doctor, Fridge Manager, and the agent skill, with Pre-Scoring as its only
+  paper. Terlingua, Synaptics, and the business-card app stay in the full
+  CV/archive.
+- The two solo papers (MedTokenBudget, Mass-Conservation) carry little weight,
+  in the owner's view: list them after Pre-Scoring on the research resume, keep
+  them in the CV and archive, and leave them off the homepage and AI resume.
 - The research resume prioritizes papers and research experience; its
   Additional Experience keeps Piezolab, the medical-domain LLM work, and UCSC
   teaching. PMAOS and the broader industry record stay in the full CV.
